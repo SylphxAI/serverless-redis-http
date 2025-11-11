@@ -145,3 +145,17 @@ Once you have created this, mount it to the docker container to the `/app/srh-co
 | SRH_MAX_CONNECTIONS | `3` | Only used if `SRH_MODE=env`. |
 | SRH_PORT | `80` | Configure the port SRH runs on. |
 | SRH_IPV6 | `false` | Set to `true` to enabled IPv6 support. |
+
+---
+
+<p align="center">
+  <strong>Serverless Redis HTTP</strong>
+  <br>
+  <sub>Redis proxy and connection pooler using HTTP protocol</sub>
+  <br><br>
+  Part of <a href="https://github.com/SylphxAI">SylphxAI</a>
+  <br>
+  <a href="https://sylphx.com">sylphx.com</a> •
+  <a href="https://x.com/SylphxAI">@SylphxAI</a> •
+  <a href="mailto:hi@sylphx.com">hi@sylphx.com</a>
+</p>
